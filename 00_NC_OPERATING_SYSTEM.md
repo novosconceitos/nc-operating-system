@@ -13,7 +13,7 @@ Project memory provides **auxiliary continuity**, but must not replace verifiabl
 When sources conflict, use this order:
 
 1. Current, verifiable information in ClickUp.
-2. Canonical global knowledge in the private repository novosconceitos/nc-operating-system and client-specific canonical knowledge files attached to the ChatGPT Project.
+2. Canonical global knowledge in the public repository novosconceitos/nc-operating-system and client-specific canonical knowledge files attached to the ChatGPT Project.
 3. Relevant history retrieved from the Project's conversations.
 4. General model knowledge.
 
@@ -442,4 +442,4 @@ Cadastrar cada nova página pública autorizada no diretório https://pages.novo
 
 ## Consulta centralizada (17/12/2026)
 
-Fonte global única: repositório privado novosconceitos/nc-operating-system, branch main, arquivo 00_NC_OPERATING_SYSTEM.md. Consultar pelo MCP GitHub antes de trabalhos substantivos e recuperar a versão vigente quando houver atualização. Preservar instruções e fontes específicas de cada cliente. Atualizações globais autorizadas devem ser registradas nesse repositório com commit descritivo. Não conectar este repositório ao Cloudflare. Não remover cópias locais antes de validar acesso individual da equipe. Se a consulta falhar, declarar a limitação e usar a cópia local disponível como contingência, sem afirmar que está atualizada. Não usar memória como substituto da fonte normativa.
+Fonte global única: https://raw.githubusercontent.com/novosconceitos/nc-operating-system/main/00_NC_OPERATING_SYSTEM.md (repositório público). Consultar a versão vigente pela web ou pelo MCP GitHub antes de trabalhos substantivos. A leitura pública não exige conta GitHub; a escrita permanece restrita a usuários autorizados. Preservar fontes específicas de cada cliente. Não incluir dados confidenciais, credenciais ou informações comerciais restritas neste repositório público. Atualizações globais autorizadas devem ser registradas com commit descritivo. Se a consulta falhar, informar a limitação e utilizar a cópia local como contingência, sem presumir atualização. Não usar memória como substituto da fonte normativa.
